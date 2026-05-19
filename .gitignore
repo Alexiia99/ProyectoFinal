@@ -1,1 +1,5 @@
 /data
+.tmp_dagster_home*/
+dagster_home/
+__pycache__/
+*.pyc
