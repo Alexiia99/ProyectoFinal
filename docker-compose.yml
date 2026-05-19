@@ -1,0 +1,40 @@
+services:
+
+  dagster:
+    build:
+      context: .
+      dockerfile: dockerfiles/Dockerfile.dagster
+    environment:
+      MLFLOW_TRACKING_URI: ${DAGSHUB_MLFLOW_URI}
+      MLFLOW_TRACKING_USERNAME: ${DAGSHUB_USERNAME}
+      MLFLOW_TRACKING_PASSWORD: ${DAGSHUB_TOKEN}
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./dagster_home:/app/dagster_home
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./project.yaml:/app/project.yaml:ro
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request; urllib.request.urlopen('http://localhost:3000/server_info')"]
+      interval: 10s
+      retries: 10
+      start_period: 30s
+
+  streamlit:
+    build:
+      context: .
+      dockerfile: dockerfiles/Dockerfile.streamlit
+    environment:
+      MLFLOW_TRACKING_URI: ${DAGSHUB_MLFLOW_URI}
+      MLFLOW_TRACKING_USERNAME: ${DAGSHUB_USERNAME}
+      MLFLOW_TRACKING_PASSWORD: ${DAGSHUB_TOKEN}
+    ports:
+      - "8501:8501"
+    depends_on:
+      - dagster
+    network_mode: host
+
+volumes:
+  dagster_home:

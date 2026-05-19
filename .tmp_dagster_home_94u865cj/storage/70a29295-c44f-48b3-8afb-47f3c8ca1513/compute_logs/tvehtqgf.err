@@ -1,0 +1,33 @@
+[32m2026-04-29 00:02:51 +0200[0m - dagster - [34mDEBUG[0m - lse_pipeline - 70a29295-c44f-48b3-8afb-47f3c8ca1513 - 158934 - LOGS_CAPTURED - Started capturing logs in process (pid: 158934).
+[32m2026-04-29 00:02:51 +0200[0m - dagster - [34mDEBUG[0m - lse_pipeline - 70a29295-c44f-48b3-8afb-47f3c8ca1513 - 158934 - trained_model_lstm - STEP_START - Started execution of step "trained_model_lstm".
+2026/04/29 00:02:51 INFO alembic.runtime.migration: Context impl SQLiteImpl.
+2026/04/29 00:02:51 INFO alembic.runtime.migration: Will assume non-transactional DDL.
+[32m2026-04-29 00:02:51 +0200[0m - dagster - [34mDEBUG[0m - lse_pipeline - 70a29295-c44f-48b3-8afb-47f3c8ca1513 - trained_model_lstm - Loading file from: /home/alexia/ProyectoFinal/.tmp_dagster_home_94u865cj/storage/landmark_dataset using PickledObjectFilesystemIOManager...
+[32m2026-04-29 00:02:51 +0200[0m - dagster - [34mDEBUG[0m - lse_pipeline - 70a29295-c44f-48b3-8afb-47f3c8ca1513 - 158934 - trained_model_lstm - LOADED_INPUT - Loaded input "landmark_dataset" using input manager "io_manager", from output "result" of step "landmark_dataset"
+[32m2026-04-29 00:02:51 +0200[0m - dagster - [34mDEBUG[0m - lse_pipeline - 70a29295-c44f-48b3-8afb-47f3c8ca1513 - 158934 - trained_model_lstm - STEP_INPUT - Got input "landmark_dataset" of type "String". (Type check passed).
+[32m2026-04-29 00:02:51 +0200[0m - dagster - [34mINFO[0m - lse_pipeline - 70a29295-c44f-48b3-8afb-47f3c8ca1513 - trained_model_lstm - Datos cargados: X=(898, 30, 63) | clases=['hola', 'adios', 'gracias', 'por_favor', 'si', 'no', 'bien', 'ayuda', 'casa', 'amigo', 'none']
+2026-04-29 00:02:51.731057: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+[32m2026-04-29 00:02:51 +0200[0m - dagster - [34mINFO[0m - lse_pipeline - 70a29295-c44f-48b3-8afb-47f3c8ca1513 - trained_model_lstm - Modelo creado: None
+[32m2026-04-29 00:03:30 +0200[0m - dagster - [34mINFO[0m - lse_pipeline - 70a29295-c44f-48b3-8afb-47f3c8ca1513 - trained_model_lstm - Entrenamiento completado — val_loss=0.3357 | val_acc=0.9333
+[32m2026-04-29 00:03:30 +0200[0m - dagster - [34mERROR[0m - [31mlse_pipeline - 70a29295-c44f-48b3-8afb-47f3c8ca1513 - 158934 - trained_model_lstm - STEP_FAILURE - Execution of step "trained_model_lstm" failed.
+
+dagster._core.errors.DagsterExecutionStepExecutionError: Error occurred while executing op "trained_model_lstm"::
+
+ValueError: Number of classes, 10, does not match size of target_names, 11. Try specifying the labels parameter
+
+Stack Trace:
+  File "/home/alexia/.local/lib/python3.10/site-packages/dagster/_core/execution/plan/utils.py", line 57, in op_execution_error_boundary
+    yield
+  File "/home/alexia/.local/lib/python3.10/site-packages/dagster/_utils/__init__.py", line 394, in iterate_with_context
+    next_output = next(iterator)
+  File "/home/alexia/.local/lib/python3.10/site-packages/dagster/_core/execution/plan/compute_generator.py", line 135, in _coerce_op_compute_fn_to_iterator
+    result = invoke_compute_fn(
+  File "/home/alexia/.local/lib/python3.10/site-packages/dagster/_core/execution/plan/compute_generator.py", line 115, in invoke_compute_fn
+    return fn(context, **args_to_pass) if context_arg_provided else fn(**args_to_pass)
+  File "/home/alexia/ProyectoFinal/dagster_mlops/assets/model_lstm.py", line 147, in trained_model_lstm
+    report = classification_report(y_val, y_pred, target_names=ALL_LABELS)
+  File "/home/alexia/.local/lib/python3.10/site-packages/sklearn/utils/_param_validation.py", line 218, in wrapper
+    return func(*args, **kwargs)
+  File "/home/alexia/.local/lib/python3.10/site-packages/sklearn/metrics/_classification.py", line 2970, in classification_report
+    raise ValueError(
+[0m

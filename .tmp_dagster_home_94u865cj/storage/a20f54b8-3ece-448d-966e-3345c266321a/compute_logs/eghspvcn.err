@@ -1,0 +1,15 @@
+[32m2026-04-29 10:26:35 +0200[0m - dagster - [34mDEBUG[0m - lse_pipeline - a20f54b8-3ece-448d-966e-3345c266321a - 190850 - LOGS_CAPTURED - Started capturing logs in process (pid: 190850).
+[32m2026-04-29 10:26:35 +0200[0m - dagster - [34mDEBUG[0m - lse_pipeline - a20f54b8-3ece-448d-966e-3345c266321a - 190850 - registered_model_lstm - STEP_START - Started execution of step "registered_model_lstm".
+2026/04/29 10:26:35 INFO alembic.runtime.migration: Context impl SQLiteImpl.
+2026/04/29 10:26:35 INFO alembic.runtime.migration: Will assume non-transactional DDL.
+[32m2026-04-29 10:26:35 +0200[0m - dagster - [34mDEBUG[0m - lse_pipeline - a20f54b8-3ece-448d-966e-3345c266321a - registered_model_lstm - Loading file from: /home/alexia/ProyectoFinal/.tmp_dagster_home_94u865cj/storage/trained_model_lstm using PickledObjectFilesystemIOManager...
+[32m2026-04-29 10:26:35 +0200[0m - dagster - [34mDEBUG[0m - lse_pipeline - a20f54b8-3ece-448d-966e-3345c266321a - 190850 - registered_model_lstm - LOADED_INPUT - Loaded input "trained_model_lstm" using input manager "io_manager"
+[32m2026-04-29 10:26:35 +0200[0m - dagster - [34mDEBUG[0m - lse_pipeline - a20f54b8-3ece-448d-966e-3345c266321a - 190850 - registered_model_lstm - STEP_INPUT - Got input "trained_model_lstm" of type "dict". (Type check passed).
+2026/04/29 10:26:36 INFO mlflow.tracking.fluent: Experiment with name 'lse_recognition' does not exist. Creating a new experiment.
+2026/04/29 10:27:30 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: lse_model, version 1
+[32m2026-04-29 10:27:32 +0200[0m - dagster - [34mINFO[0m - lse_pipeline - a20f54b8-3ece-448d-966e-3345c266321a - registered_model_lstm - Modelo v1 registrado y promovido a production
+[32m2026-04-29 10:27:32 +0200[0m - dagster - [34mDEBUG[0m - lse_pipeline - a20f54b8-3ece-448d-966e-3345c266321a - 190850 - registered_model_lstm - STEP_OUTPUT - Yielded output "result" of type "String". (Type check passed).
+[32m2026-04-29 10:27:32 +0200[0m - dagster - [34mDEBUG[0m - lse_pipeline - a20f54b8-3ece-448d-966e-3345c266321a - registered_model_lstm - Writing file at: /home/alexia/ProyectoFinal/.tmp_dagster_home_94u865cj/storage/registered_model_lstm using PickledObjectFilesystemIOManager...
+[32m2026-04-29 10:27:32 +0200[0m - dagster - [34mDEBUG[0m - lse_pipeline - a20f54b8-3ece-448d-966e-3345c266321a - 190850 - registered_model_lstm - ASSET_MATERIALIZATION - Materialized value registered_model_lstm.
+[32m2026-04-29 10:27:32 +0200[0m - dagster - [34mDEBUG[0m - lse_pipeline - a20f54b8-3ece-448d-966e-3345c266321a - 190850 - registered_model_lstm - HANDLED_OUTPUT - Handled output "result" using IO manager "io_manager"
+[32m2026-04-29 10:27:32 +0200[0m - dagster - [34mDEBUG[0m - lse_pipeline - a20f54b8-3ece-448d-966e-3345c266321a - 190850 - registered_model_lstm - STEP_SUCCESS - Finished execution of step "registered_model_lstm" in 56.01s.

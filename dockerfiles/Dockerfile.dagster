@@ -1,0 +1,26 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+RUN apt-get update && apt-get install -y \
+    git libgl1 libglib2.0-0 \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY pyproject.toml ./
+
+RUN pip install dagster dagster-webserver mlflow mediapipe \
+    tensorflow tf2onnx opencv-python-headless \
+    scikit-learn matplotlib seaborn pyyaml pandas
+
+RUN git init && git config user.email "docker@localhost" && git config user.name "Docker"
+
+COPY dagster_mlops/ ./dagster_mlops/
+COPY project.yaml ./
+COPY hand_landmarker.task ./
+
+ENV DAGSTER_HOME=/app/dagster_home
+RUN mkdir -p $DAGSTER_HOME
+
+EXPOSE 3000
+
+CMD ["dagster", "dev", "-h", "0.0.0.0", "-p", "3000", "-m", "dagster_mlops.definitions"]

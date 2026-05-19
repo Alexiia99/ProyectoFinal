@@ -1,0 +1,41 @@
+[32m2026-05-03 16:40:00 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - 899313 - LOGS_CAPTURED - Started capturing logs in process (pid: 899313).
+[32m2026-05-03 16:40:00 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - 899313 - landmark_dataset - STEP_START - Started execution of step "landmark_dataset".
+2026/05/03 16:40:00 INFO alembic.runtime.migration: Context impl SQLiteImpl.
+2026/05/03 16:40:00 INFO alembic.runtime.migration: Will assume non-transactional DDL.
+[32m2026-05-03 16:40:00 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - landmark_dataset - Loading file from: /home/alexia/ProyectoFinal/dagster_home/storage/raw_dataset using PickledObjectFilesystemIOManager...
+[32m2026-05-03 16:40:00 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - 899313 - landmark_dataset - LOADED_INPUT - Loaded input "raw_dataset" using input manager "io_manager", from output "result" of step "raw_dataset"
+[32m2026-05-03 16:40:00 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - 899313 - landmark_dataset - STEP_INPUT - Got input "raw_dataset" of type "String". (Type check passed).
+Dropped Escape call with ulEscapeCode : 0x03007703
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1777819201.216053  899741 gl_context_egl.cc:85] Successfully initialized EGL. Major : 1 Minor: 5
+I0000 00:00:1777819201.281198  899808 gl_context.cc:385] GL version: 3.1 (OpenGL ES 3.1 Mesa 23.2.1-1ubuntu3.1~22.04.3), renderer: D3D12 (AMD Radeon(TM) Graphics)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1777819201.341627  899743 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1777819201.391300  899745 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+[32m2026-05-03 16:40:01 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - landmark_dataset - Procesando 'hola': 170 vídeos...
+W0000 00:00:1777819201.517454  899745 landmark_projection_calculator.cc:78] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+[32m2026-05-03 16:45:35 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - landmark_dataset -   hola: 169 secuencias (1 vídeos omitidos)
+[32m2026-05-03 16:45:35 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - landmark_dataset - Procesando 'adios': 170 vídeos...
+[32m2026-05-03 16:51:33 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - landmark_dataset -   adios: 170 secuencias (0 vídeos omitidos)
+[32m2026-05-03 16:51:33 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - landmark_dataset - Procesando 'gracias': 170 vídeos...
+[32m2026-05-03 16:56:47 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - landmark_dataset -   gracias: 168 secuencias (2 vídeos omitidos)
+[32m2026-05-03 16:56:47 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - landmark_dataset - Procesando 'por_favor': 170 vídeos...
+[32m2026-05-03 17:01:45 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - landmark_dataset -   por_favor: 170 secuencias (0 vídeos omitidos)
+[32m2026-05-03 17:01:45 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - landmark_dataset - Procesando 'si': 170 vídeos...
+[32m2026-05-03 17:06:46 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - landmark_dataset -   si: 169 secuencias (1 vídeos omitidos)
+[32m2026-05-03 17:06:46 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - landmark_dataset - Procesando 'no': 170 vídeos...
+[32m2026-05-03 17:11:44 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - landmark_dataset -   no: 170 secuencias (0 vídeos omitidos)
+[32m2026-05-03 17:11:44 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - landmark_dataset - Procesando 'bien': 170 vídeos...
+[32m2026-05-03 17:16:55 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - landmark_dataset -   bien: 169 secuencias (1 vídeos omitidos)
+[32m2026-05-03 17:16:55 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - landmark_dataset - Procesando 'ayuda': 170 vídeos...
+[32m2026-05-03 17:22:15 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - landmark_dataset -   ayuda: 169 secuencias (1 vídeos omitidos)
+[32m2026-05-03 17:22:15 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - landmark_dataset - Procesando 'casa': 170 vídeos...
+[32m2026-05-03 17:27:14 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - landmark_dataset -   casa: 168 secuencias (2 vídeos omitidos)
+[32m2026-05-03 17:27:14 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - landmark_dataset - Procesando 'amigo': 170 vídeos...
+[32m2026-05-03 17:32:17 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - landmark_dataset -   amigo: 169 secuencias (1 vídeos omitidos)
+[32m2026-05-03 17:32:17 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - landmark_dataset - Landmarks extraídos: {'hola': 169, 'adios': 170, 'gracias': 168, 'por_favor': 170, 'si': 169, 'no': 170, 'bien': 169, 'ayuda': 169, 'casa': 168, 'amigo': 169}
+[32m2026-05-03 17:32:17 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - 899313 - landmark_dataset - STEP_OUTPUT - Yielded output "result" of type "String". (Type check passed).
+[32m2026-05-03 17:32:17 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - landmark_dataset - Writing file at: /home/alexia/ProyectoFinal/dagster_home/storage/landmark_dataset using PickledObjectFilesystemIOManager...
+[32m2026-05-03 17:32:17 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - 899313 - landmark_dataset - ASSET_MATERIALIZATION - Materialized value landmark_dataset.
+[32m2026-05-03 17:32:17 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - 899313 - landmark_dataset - HANDLED_OUTPUT - Handled output "result" using IO manager "io_manager"
+[32m2026-05-03 17:32:17 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - 899313 - landmark_dataset - STEP_SUCCESS - Finished execution of step "landmark_dataset" in 51m14s.

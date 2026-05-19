@@ -1,0 +1,32 @@
+[32m2026-05-03 17:32:27 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - 1104676 - LOGS_CAPTURED - Started capturing logs in process (pid: 1104676).
+[32m2026-05-03 17:32:27 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - 1104676 - trained_model_bilstm - STEP_START - Started execution of step "trained_model_bilstm".
+2026/05/03 17:32:27 INFO alembic.runtime.migration: Context impl SQLiteImpl.
+2026/05/03 17:32:27 INFO alembic.runtime.migration: Will assume non-transactional DDL.
+[32m2026-05-03 17:32:27 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - trained_model_bilstm - Loading file from: /home/alexia/ProyectoFinal/dagster_home/storage/landmark_dataset using PickledObjectFilesystemIOManager...
+[32m2026-05-03 17:32:27 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - 1104676 - trained_model_bilstm - LOADED_INPUT - Loaded input "landmark_dataset" using input manager "io_manager", from output "result" of step "landmark_dataset"
+[32m2026-05-03 17:32:27 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - 1104676 - trained_model_bilstm - STEP_INPUT - Got input "landmark_dataset" of type "String". (Type check passed).
+2026-05-03 17:32:27.464234: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+[32m2026-05-03 17:33:33 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - trained_model_bilstm - val_loss=0.2219 | val_acc=0.9322
+[32m2026-05-03 17:33:33 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - trained_model_bilstm - 
+              precision    recall  f1-score   support
+
+        hola       0.90      0.90      0.90        31
+       adios       1.00      0.97      0.99        34
+     gracias       0.89      0.94      0.92        35
+   por_favor       0.79      0.88      0.83        34
+          si       0.94      0.97      0.96        33
+          no       1.00      1.00      1.00        30
+        bien       0.97      0.95      0.96        38
+       ayuda       0.91      0.97      0.94        40
+        casa       1.00      0.72      0.84        32
+       amigo       0.97      1.00      0.98        32
+
+    accuracy                           0.93       339
+   macro avg       0.94      0.93      0.93       339
+weighted avg       0.94      0.93      0.93       339
+
+[32m2026-05-03 17:33:42 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - 1104676 - trained_model_bilstm - STEP_OUTPUT - Yielded output "result" of type "dict". (Type check passed).
+[32m2026-05-03 17:33:42 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - trained_model_bilstm - Writing file at: /home/alexia/ProyectoFinal/dagster_home/storage/trained_model_bilstm using PickledObjectFilesystemIOManager...
+[32m2026-05-03 17:33:42 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - 1104676 - trained_model_bilstm - ASSET_MATERIALIZATION - Materialized value trained_model_bilstm.
+[32m2026-05-03 17:33:42 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - 1104676 - trained_model_bilstm - HANDLED_OUTPUT - Handled output "result" using IO manager "io_manager"
+[32m2026-05-03 17:33:42 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - 1104676 - trained_model_bilstm - STEP_SUCCESS - Finished execution of step "trained_model_bilstm" in 1m13s.

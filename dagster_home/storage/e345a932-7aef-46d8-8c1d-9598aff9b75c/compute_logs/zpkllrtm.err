@@ -1,0 +1,21 @@
+[32m2026-05-03 16:39:51 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - 898704 - LOGS_CAPTURED - Started capturing logs in process (pid: 898704).
+[32m2026-05-03 16:39:51 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - 898704 - raw_dataset - STEP_START - Started execution of step "raw_dataset".
+[32m2026-05-03 16:39:51 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - raw_dataset -   hola: 170 vídeos
+[32m2026-05-03 16:39:51 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - raw_dataset -   adios: 170 vídeos
+[32m2026-05-03 16:39:51 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - raw_dataset -   gracias: 170 vídeos
+[32m2026-05-03 16:39:51 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - raw_dataset -   por_favor: 170 vídeos
+[32m2026-05-03 16:39:51 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - raw_dataset -   si: 170 vídeos
+[32m2026-05-03 16:39:51 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - raw_dataset -   no: 170 vídeos
+[32m2026-05-03 16:39:51 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - raw_dataset -   bien: 170 vídeos
+[32m2026-05-03 16:39:51 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - raw_dataset -   ayuda: 170 vídeos
+[32m2026-05-03 16:39:51 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - raw_dataset -   casa: 170 vídeos
+[32m2026-05-03 16:39:51 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - raw_dataset -   amigo: 170 vídeos
+[32m2026-05-03 16:39:51 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - raw_dataset - Dataset verificado: 1700 vídeos en 10 clases
+[32m2026-05-03 16:39:51 +0200[0m - dagster - [34mINFO[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - raw_dataset - Estadísticas por clase: {'hola': 170, 'adios': 170, 'gracias': 170, 'por_favor': 170, 'si': 170, 'no': 170, 'bien': 170, 'ayuda': 170, 'casa': 170, 'amigo': 170}
+[32m2026-05-03 16:39:51 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - 898704 - raw_dataset - STEP_OUTPUT - Yielded output "result" of type "String". (Type check passed).
+[32m2026-05-03 16:39:51 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - raw_dataset - Writing file at: /home/alexia/ProyectoFinal/dagster_home/storage/raw_dataset using PickledObjectFilesystemIOManager...
+2026/05/03 16:39:51 INFO alembic.runtime.migration: Context impl SQLiteImpl.
+2026/05/03 16:39:51 INFO alembic.runtime.migration: Will assume non-transactional DDL.
+[32m2026-05-03 16:39:51 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - 898704 - raw_dataset - ASSET_MATERIALIZATION - Materialized value raw_dataset.
+[32m2026-05-03 16:39:51 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - 898704 - raw_dataset - HANDLED_OUTPUT - Handled output "result" using IO manager "io_manager"
+[32m2026-05-03 16:39:51 +0200[0m - dagster - [34mDEBUG[0m - comparison_pipeline - e345a932-7aef-46d8-8c1d-9598aff9b75c - 898704 - raw_dataset - STEP_SUCCESS - Finished execution of step "raw_dataset" in 227ms.

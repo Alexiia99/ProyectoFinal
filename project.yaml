@@ -1,0 +1,33 @@
+project:
+  model_name: "lse_model_gru"
+  dagshub_repo: "Alexiia99/Dataset_Palabras"
+
+dataset:
+  labels:
+    - "hola"
+    - "adios"
+    - "gracias"
+    - "por_favor"
+    - "si"
+    - "no"
+    - "bien"
+    - "ayuda"
+    - "casa"
+    - "amigo"
+  none_class: false
+  video_dir: "data"
+  max_samples_per_class: 170
+
+training:
+  frames_per_clip: 30
+  lstm_units: 64
+  dropout: 0.3
+  epochs: 50
+  batch_size: 16
+  val_split: 0.2
+  export_dir: "models/lse_model"
+
+app:
+  result_label: "signo"
+  log_score_threshold: 0.7
+  smoothing_window: 10
